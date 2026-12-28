@@ -1,2 +1,3 @@
 Omarchy: Appearance, Setup, Remove
+Agents: Codex, Copilot, OpenCode
 Zen Browser: Google, GitHub, Itch, Youtube, Keep, WhatsApp, Take Take Take
